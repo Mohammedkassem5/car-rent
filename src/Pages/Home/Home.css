@@ -1,0 +1,10 @@
+.home-page {
+  background-color: white;
+  min-height: 100vh;
+  color: black;
+  font-family: Arial, sans-serif;
+}
+
+.home-content {
+  padding: 40px;
+}

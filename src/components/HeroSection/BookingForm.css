@@ -1,0 +1,126 @@
+.booking-form {
+  display: flex;
+  gap: 10px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin: -30px auto 0;
+  width: fit-content;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  color: black;
+}
+
+.booking-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 180px;
+  flex: 1 1 180px;
+  color: black;
+  background: white;
+}
+
+.booking-form button {
+  background-color: black;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+  flex: 1 1 180px;
+}
+
+.booking-form button:hover {
+  background-color: #333;
+}
+
+.autocomplete-container {
+  position: relative;
+  width: 180px;
+  flex: 1 1 180px;
+}
+
+.suggestions-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 5px 0 0 0;
+  z-index: 99;
+  max-height: 150px;
+  overflow-y: auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: black;
+}
+
+.suggestions-list li {
+  padding: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.suggestions-list li:hover {
+  background-color: #f0f0f0;
+}
+
+@media (max-width: 768px) {
+  .booking-form {
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+    align-items: flex-start;   
+  }
+
+
+  .booking-form input,
+  .booking-form button {
+    width: 100%;
+    font-size: 13px;
+    padding: 10px;
+    flex: 1 1 auto;
+  }
+
+
+  .booking-form .date-input {
+    width: 140px;        
+    flex: 0 0 140px;
+    height: 36px;
+    font-size: 12px;     
+    padding: 6px 8px;
+  }
+
+
+  .booking-form .date-input::-webkit-calendar-picker-indicator {
+    width: 16px;
+    height: 16px;
+  }
+
+
+  .booking-form .date-input {
+    transform: scale(0.92);          
+    transform-origin: left center;   
+  }
+
+
+  .autocomplete-container {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+}
+
+
+.booking-form input,
+.booking-form button {
+  -webkit-tap-highlight-color: transparent;
+}

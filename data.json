@@ -1,0 +1,962 @@
+{
+  "brands": [
+    {
+      "id": 1,
+      "name": "Toyota",
+      "slug": "toyota",
+      "logo": "https://cdn.simpleicons.org/toyota/000000"
+    },
+    {
+      "id": 2,
+      "name": "Ford",
+      "slug": "ford",
+      "logo": "https://cdn.simpleicons.org/ford/000000"
+    },
+    {
+      "id": 3,
+      "name": "Tesla",
+      "slug": "tesla",
+      "logo": "https://cdn.simpleicons.org/tesla/000000"
+    },
+    {
+      "id": 4,
+      "name": "Volkswagen",
+      "slug": "volkswagen",
+      "logo": "https://cdn.simpleicons.org/volkswagen/000000"
+    },
+    {
+      "id": 5,
+      "name": "Honda",
+      "slug": "honda",
+      "logo": "https://cdn.simpleicons.org/honda/000000"
+    },
+    {
+      "id": 6,
+      "name": "Nissan",
+      "slug": "nissan",
+      "logo": "https://cdn.simpleicons.org/nissan/000000"
+    },
+    {
+      "id": 7,
+      "name": "Chevrolet",
+      "slug": "chevrolet",
+      "logo": "https://cdn.simpleicons.org/chevrolet/000000"
+    },
+    {
+      "id": 8,
+      "name": "BMW",
+      "slug": "bmw",
+      "logo": "https://cdn.simpleicons.org/bmw/000000"
+    },
+    {
+      "id": 9,
+      "name": "Mercedes-Benz",
+      "slug": "mercedesbenz",
+      "logo": "https://cdn.simpleicons.org/mercedes/000000"
+    },
+    {
+      "id": 10,
+      "name": "Hyundai",
+      "slug": "hyundai",
+      "logo": "https://cdn.simpleicons.org/hyundai/000000"
+    },
+    {
+      "id": 11,
+      "name": "Audi",
+      "slug": "audi",
+      "logo": "https://cdn.simpleicons.org/audi/000000"
+    },
+    {
+      "id": 12,
+      "name": "KIA",
+      "slug": "kia",
+      "logo": "https://cdn.simpleicons.org/kia/000000"
+    }
+  ],
+  "bodyTypes": [
+    {
+      "id": 1,
+      "name": "SUV",
+      "slug": "suv",
+      "icon": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 320 180'><rect x='0' y='0' width='320' height='180' rx='16' fill='%23f2f2f2'/><g fill='none' stroke='%23000' stroke-width='8'><path d='M40 110 L90 80 L210 80 L250 110 L280 110 L280 130 L40 130 Z' fill='%23fff'/><circle cx='105' cy='130' r='16' fill='%23000'/><circle cx='235' cy='130' r='16' fill='%23000'/></g><text x='160' y='55' font-family='Arial' font-size='22' text-anchor='middle' fill='%23000'>SUV</text></svg>"
+    },
+    {
+      "id": 2,
+      "name": "Crossover",
+      "slug": "crossover",
+      "icon": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 320 180'><rect x='0' y='0' width='320' height='180' rx='16' fill='%23f2f2f2'/><g fill='none' stroke='%23000' stroke-width='8'><path d='M40 110 L90 80 L210 80 L250 110 L280 110 L280 130 L40 130 Z' fill='%23fff'/><circle cx='105' cy='130' r='16' fill='%23000'/><circle cx='235' cy='130' r='16' fill='%23000'/></g><text x='160' y='55' font-family='Arial' font-size='22' text-anchor='middle' fill='%23000'>Crossover</text></svg>"
+    },
+    {
+      "id": 3,
+      "name": "Wagon",
+      "slug": "wagon",
+      "icon": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 320 180'><rect x='0' y='0' width='320' height='180' rx='16' fill='%23f2f2f2'/><g fill='none' stroke='%23000' stroke-width='8'><path d='M40 110 L90 80 L210 80 L250 110 L280 110 L280 130 L40 130 Z' fill='%23fff'/><circle cx='105' cy='130' r='16' fill='%23000'/><circle cx='235' cy='130' r='16' fill='%23000'/></g><text x='160' y='55' font-family='Arial' font-size='22' text-anchor='middle' fill='%23000'>Wagon</text></svg>"
+    },
+    {
+      "id": 4,
+      "name": "Family MPV",
+      "slug": "mpv",
+      "icon": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 320 180'><rect x='0' y='0' width='320' height='180' rx='16' fill='%23f2f2f2'/><g fill='none' stroke='%23000' stroke-width='8'><path d='M40 110 L90 80 L210 80 L250 110 L280 110 L280 130 L40 130 Z' fill='%23fff'/><circle cx='105' cy='130' r='16' fill='%23000'/><circle cx='235' cy='130' r='16' fill='%23000'/></g><text x='160' y='55' font-family='Arial' font-size='22' text-anchor='middle' fill='%23000'>Family MPV</text></svg>"
+    },
+    {
+      "id": 5,
+      "name": "Sport Coupe",
+      "slug": "sport-coupe",
+      "icon": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 320 180'><rect x='0' y='0' width='320' height='180' rx='16' fill='%23f2f2f2'/><g fill='none' stroke='%23000' stroke-width='8'><path d='M40 110 L90 80 L210 80 L250 110 L280 110 L280 130 L40 130 Z' fill='%23fff'/><circle cx='105' cy='130' r='16' fill='%23000'/><circle cx='235' cy='130' r='16' fill='%23000'/></g><text x='160' y='55' font-family='Arial' font-size='22' text-anchor='middle' fill='%23000'>Sport Coupe</text></svg>"
+    },
+    {
+      "id": 6,
+      "name": "Compact",
+      "slug": "compact",
+      "icon": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 320 180'><rect x='0' y='0' width='320' height='180' rx='16' fill='%23f2f2f2'/><g fill='none' stroke='%23000' stroke-width='8'><path d='M40 110 L90 80 L210 80 L250 110 L280 110 L280 130 L40 130 Z' fill='%23fff'/><circle cx='105' cy='130' r='16' fill='%23000'/><circle cx='235' cy='130' r='16' fill='%23000'/></g><text x='160' y='55' font-family='Arial' font-size='22' text-anchor='middle' fill='%23000'>Compact</text></svg>"
+    },
+    {
+      "id": 7,
+      "name": "Coupe",
+      "slug": "coupe",
+      "icon": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 320 180'><rect x='0' y='0' width='320' height='180' rx='16' fill='%23f2f2f2'/><g fill='none' stroke='%23000' stroke-width='8'><path d='M40 110 L90 80 L210 80 L250 110 L280 110 L280 130 L40 130 Z' fill='%23fff'/><circle cx='105' cy='130' r='16' fill='%23000'/><circle cx='235' cy='130' r='16' fill='%23000'/></g><text x='160' y='55' font-family='Arial' font-size='22' text-anchor='middle' fill='%23000'>Coupe</text></svg>"
+    },
+    {
+      "id": 8,
+      "name": "Pickup",
+      "slug": "pickup",
+      "icon": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 320 180'><rect x='0' y='0' width='320' height='180' rx='16' fill='%23f2f2f2'/><g fill='none' stroke='%23000' stroke-width='8'><path d='M40 110 L90 80 L210 80 L250 110 L280 110 L280 130 L40 130 Z' fill='%23fff'/><circle cx='105' cy='130' r='16' fill='%23000'/><circle cx='235' cy='130' r='16' fill='%23000'/></g><text x='160' y='55' font-family='Arial' font-size='22' text-anchor='middle' fill='%23000'>Pickup</text></svg>"
+    },
+    {
+      "id": 9,
+      "name": "Sedan",
+      "slug": "sedan",
+      "icon": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 320 180'><rect x='0' y='0' width='320' height='180' rx='16' fill='%23f2f2f2'/><g fill='none' stroke='%23000' stroke-width='8'><path d='M40 110 L90 80 L210 80 L250 110 L280 110 L280 130 L40 130 Z' fill='%23fff'/><circle cx='105' cy='130' r='16' fill='%23000'/><circle cx='235' cy='130' r='16' fill='%23000'/></g><text x='160' y='55' font-family='Arial' font-size='22' text-anchor='middle' fill='%23000'>Sedan</text></svg>"
+    },
+    {
+      "id": 10,
+      "name": "Limousine",
+      "slug": "limousine",
+      "icon": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 320 180'><rect x='0' y='0' width='320' height='180' rx='16' fill='%23f2f2f2'/><g fill='none' stroke='%23000' stroke-width='8'><path d='M40 110 L90 80 L210 80 L250 110 L280 110 L280 130 L40 130 Z' fill='%23fff'/><circle cx='105' cy='130' r='16' fill='%23000'/><circle cx='235' cy='130' r='16' fill='%23000'/></g><text x='160' y='55' font-family='Arial' font-size='22' text-anchor='middle' fill='%23000'>Limousine</text></svg>"
+    },
+    {
+      "id": 11,
+      "name": "Convertible",
+      "slug": "convertible",
+      "icon": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 320 180'><rect x='0' y='0' width='320' height='180' rx='16' fill='%23f2f2f2'/><g fill='none' stroke='%23000' stroke-width='8'><path d='M40 110 L90 80 L210 80 L250 110 L280 110 L280 130 L40 130 Z' fill='%23fff'/><circle cx='105' cy='130' r='16' fill='%23000'/><circle cx='235' cy='130' r='16' fill='%23000'/></g><text x='160' y='55' font-family='Arial' font-size='22' text-anchor='middle' fill='%23000'>Convertible</text></svg>"
+    },
+    {
+      "id": 12,
+      "name": "Hatchback",
+      "slug": "hatchback",
+      "icon": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 320 180'><rect x='0' y='0' width='320' height='180' rx='16' fill='%23f2f2f2'/><g fill='none' stroke='%23000' stroke-width='8'><path d='M40 110 L90 80 L210 80 L250 110 L280 110 L280 130 L40 130 Z' fill='%23fff'/><circle cx='105' cy='130' r='16' fill='%23000'/><circle cx='235' cy='130' r='16' fill='%23000'/></g><text x='160' y='55' font-family='Arial' font-size='22' text-anchor='middle' fill='%23000'>Hatchback</text></svg>"
+    }
+  ],
+  "cars": [
+    {
+      "id": 1,
+      "slug": "porsche-cayenne-gts-2022",
+      "name": "Porsche Cayenne GTS 2022",
+      "brand": "Porsche",
+      "model": "Cayenne",
+      "variant": "GTS",
+      "year": 2022,
+      "body_type": "SUV",
+      "price_per_day": 78.9,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "4,000 km",
+        "transmission": "Automatic",
+        "seats": 4,
+        "fuel_type": "Electric",
+        "drivetrain": "AWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=porsche&modelFamily=Cayenne&modelYear=2022&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=porsche&modelFamily=Cayenne&modelYear=2022&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=porsche&modelFamily=Cayenne&modelYear=2022&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=porsche&modelFamily=Cayenne&modelYear=2022&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "slug": "bmw-3-series-330i-2021",
+      "name": "BMW 3 Series 330i 2021",
+      "brand": "BMW",
+      "model": "3 Series",
+      "variant": "330i",
+      "year": 2021,
+      "body_type": "Sedan",
+      "price_per_day": 65.0,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "12,000 km",
+        "transmission": "Automatic",
+        "seats": 5,
+        "fuel_type": "Petrol",
+        "drivetrain": "AWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=bmw&modelFamily=3+Series&modelYear=2021&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=bmw&modelFamily=3+Series&modelYear=2021&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=bmw&modelFamily=3+Series&modelYear=2021&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=bmw&modelFamily=3+Series&modelYear=2021&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "slug": "audi-a6-premium-2020",
+      "name": "Audi A6 Premium 2020",
+      "brand": "Audi",
+      "model": "A6",
+      "variant": "Premium",
+      "year": 2020,
+      "body_type": "Sedan",
+      "price_per_day": 72.5,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "18,000 km",
+        "transmission": "Automatic",
+        "seats": 5,
+        "fuel_type": "Diesel",
+        "drivetrain": "AWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=audi&modelFamily=A6&modelYear=2020&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=audi&modelFamily=A6&modelYear=2020&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=audi&modelFamily=A6&modelYear=2020&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=audi&modelFamily=A6&modelYear=2020&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "slug": "mercedes-benz-c-class-c200-2019",
+      "name": "Mercedes-Benz C-Class C200 2019",
+      "brand": "Mercedes-Benz",
+      "model": "C-Class",
+      "variant": "C200",
+      "year": 2019,
+      "body_type": "Sedan",
+      "price_per_day": 68.25,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "22,000 km",
+        "transmission": "Automatic",
+        "seats": 5,
+        "fuel_type": "Petrol",
+        "drivetrain": "AWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=mercedes-benz&modelFamily=C-Class&modelYear=2019&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=mercedes-benz&modelFamily=C-Class&modelYear=2019&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=mercedes-benz&modelFamily=C-Class&modelYear=2019&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=mercedes-benz&modelFamily=C-Class&modelYear=2019&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "slug": "toyota-corolla-highline-2022",
+      "name": "Toyota Corolla Highline 2022",
+      "brand": "Toyota",
+      "model": "Corolla",
+      "variant": "Highline",
+      "year": 2022,
+      "body_type": "Compact",
+      "price_per_day": 35.99,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "9,000 km",
+        "transmission": "Automatic",
+        "seats": 5,
+        "fuel_type": "Petrol",
+        "drivetrain": "FWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=toyota&modelFamily=Corolla&modelYear=2022&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=toyota&modelFamily=Corolla&modelYear=2022&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=toyota&modelFamily=Corolla&modelYear=2022&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=toyota&modelFamily=Corolla&modelYear=2022&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "slug": "kia-sportage-ex-2021",
+      "name": "KIA Sportage EX 2021",
+      "brand": "KIA",
+      "model": "Sportage",
+      "variant": "EX",
+      "year": 2021,
+      "body_type": "Crossover",
+      "price_per_day": 42.0,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "15,000 km",
+        "transmission": "Automatic",
+        "seats": 5,
+        "fuel_type": "Petrol",
+        "drivetrain": "FWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=kia&modelFamily=Sportage&modelYear=2021&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=kia&modelFamily=Sportage&modelYear=2021&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=kia&modelFamily=Sportage&modelYear=2021&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=kia&modelFamily=Sportage&modelYear=2021&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "slug": "hyundai-elantra-gls-2020",
+      "name": "Hyundai Elantra GLS 2020",
+      "brand": "Hyundai",
+      "model": "Elantra",
+      "variant": "GLS",
+      "year": 2020,
+      "body_type": "Sedan",
+      "price_per_day": 31.5,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "20,000 km",
+        "transmission": "Automatic",
+        "seats": 5,
+        "fuel_type": "Petrol",
+        "drivetrain": "FWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=hyundai&modelFamily=Elantra&modelYear=2020&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=hyundai&modelFamily=Elantra&modelYear=2020&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=hyundai&modelFamily=Elantra&modelYear=2020&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=hyundai&modelFamily=Elantra&modelYear=2020&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "slug": "tesla-model-3-long-range-2022",
+      "name": "Tesla Model 3 Long Range 2022",
+      "brand": "Tesla",
+      "model": "Model 3",
+      "variant": "Long Range",
+      "year": 2022,
+      "body_type": "Sedan",
+      "price_per_day": 85.0,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "7,000 km",
+        "transmission": "Automatic",
+        "seats": 5,
+        "fuel_type": "Electric",
+        "drivetrain": "FWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=tesla&modelFamily=Model+3&modelYear=2022&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=tesla&modelFamily=Model+3&modelYear=2022&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=tesla&modelFamily=Model+3&modelYear=2022&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=tesla&modelFamily=Model+3&modelYear=2022&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "slug": "ford-mustang-gt-2021",
+      "name": "Ford Mustang GT 2021",
+      "brand": "Ford",
+      "model": "Mustang",
+      "variant": "GT",
+      "year": 2021,
+      "body_type": "Sport Coupe",
+      "price_per_day": 88.0,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "8,000 km",
+        "transmission": "Automatic",
+        "seats": 4,
+        "fuel_type": "Petrol",
+        "drivetrain": "FWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=ford&modelFamily=Mustang&modelYear=2021&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=ford&modelFamily=Mustang&modelYear=2021&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=ford&modelFamily=Mustang&modelYear=2021&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=ford&modelFamily=Mustang&modelYear=2021&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "slug": "chevrolet-tahoe-lt-2020",
+      "name": "Chevrolet Tahoe LT 2020",
+      "brand": "Chevrolet",
+      "model": "Tahoe",
+      "variant": "LT",
+      "year": 2020,
+      "body_type": "SUV",
+      "price_per_day": 95.0,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "16,000 km",
+        "transmission": "Automatic",
+        "seats": 7,
+        "fuel_type": "Petrol",
+        "drivetrain": "FWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=chevrolet&modelFamily=Tahoe&modelYear=2020&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=chevrolet&modelFamily=Tahoe&modelYear=2020&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=chevrolet&modelFamily=Tahoe&modelYear=2020&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=chevrolet&modelFamily=Tahoe&modelYear=2020&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "slug": "nissan-patrol-se-2019",
+      "name": "Nissan Patrol SE 2019",
+      "brand": "Nissan",
+      "model": "Patrol",
+      "variant": "SE",
+      "year": 2019,
+      "body_type": "SUV",
+      "price_per_day": 70.0,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "25,000 km",
+        "transmission": "Automatic",
+        "seats": 7,
+        "fuel_type": "Petrol",
+        "drivetrain": "FWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=nissan&modelFamily=Patrol&modelYear=2019&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=nissan&modelFamily=Patrol&modelYear=2019&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=nissan&modelFamily=Patrol&modelYear=2019&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=nissan&modelFamily=Patrol&modelYear=2019&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "slug": "volkswagen-tiguan-r-line-2022",
+      "name": "Volkswagen Tiguan R-Line 2022",
+      "brand": "Volkswagen",
+      "model": "Tiguan",
+      "variant": "R-Line",
+      "year": 2022,
+      "body_type": "Crossover",
+      "price_per_day": 60.0,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "10,000 km",
+        "transmission": "Automatic",
+        "seats": 5,
+        "fuel_type": "Petrol",
+        "drivetrain": "FWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=volkswagen&modelFamily=Tiguan&modelYear=2022&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=volkswagen&modelFamily=Tiguan&modelYear=2022&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=volkswagen&modelFamily=Tiguan&modelYear=2022&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=volkswagen&modelFamily=Tiguan&modelYear=2022&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "slug": "bmw-x5-xdrive40i-2022",
+      "name": "BMW X5 xDrive40i 2022",
+      "brand": "BMW",
+      "model": "X5",
+      "variant": "xDrive40i",
+      "year": 2022,
+      "body_type": "SUV",
+      "price_per_day": 89.0,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "8,500 km",
+        "transmission": "Automatic",
+        "seats": 5,
+        "fuel_type": "Petrol",
+        "drivetrain": "AWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=bmw&modelFamily=X5&modelYear=2022&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=bmw&modelFamily=X5&modelYear=2022&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=bmw&modelFamily=X5&modelYear=2022&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=bmw&modelFamily=X5&modelYear=2022&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "slug": "audi-q7-premium-2021",
+      "name": "Audi Q7 Premium 2021",
+      "brand": "Audi",
+      "model": "Q7",
+      "variant": "Premium",
+      "year": 2021,
+      "body_type": "SUV",
+      "price_per_day": 92.0,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "12,000 km",
+        "transmission": "Automatic",
+        "seats": 7,
+        "fuel_type": "Petrol",
+        "drivetrain": "AWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=audi&modelFamily=Q7&modelYear=2021&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=audi&modelFamily=Q7&modelYear=2021&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=audi&modelFamily=Q7&modelYear=2021&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=audi&modelFamily=Q7&modelYear=2021&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "slug": "mercedes-benz-glc-300-4matic-2022",
+      "name": "Mercedes-Benz GLC 300 4MATIC 2022",
+      "brand": "Mercedes-Benz",
+      "model": "GLC",
+      "variant": "300 4MATIC",
+      "year": 2022,
+      "body_type": "SUV",
+      "price_per_day": 97.0,
+      "currency": "USD",
+      "location": "Cairo, EG",
+      "rating": 4.6,
+      "trips": 240,
+      "availability": {
+        "status": "available",
+        "min_days": 1,
+        "max_days": 30
+      },
+      "specs": {
+        "mileage": "9,000 km",
+        "transmission": "Automatic",
+        "seats": 5,
+        "fuel_type": "Petrol",
+        "drivetrain": "AWD",
+        "doors": 4
+      },
+      "features": [
+        "Bluetooth",
+        "AUX/USB",
+        "AC",
+        "Cruise Control",
+        "ABS",
+        "Airbags",
+        "Parking Sensors"
+      ],
+      "policies": {
+        "min_age": 21,
+        "deposit_usd": 200,
+        "free_cancellation_until_hours": 24
+      },
+      "included": {
+        "insurance": "basic",
+        "mileage_per_day_km": 300
+      },
+      "images": {
+        "main": "https://cdn.imagin.studio/getImage?customer=img&make=mercedes-benz&modelFamily=GLC&modelYear=2022&angle=23&width=800&background=ffffff",
+        "gallery": [
+          "https://cdn.imagin.studio/getImage?customer=img&make=mercedes-benz&modelFamily=GLC&modelYear=2022&angle=33&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=mercedes-benz&modelFamily=GLC&modelYear=2022&angle=13&width=1024&background=ffffff",
+          "https://cdn.imagin.studio/getImage?customer=img&make=mercedes-benz&modelFamily=GLC&modelYear=2022&angle=23&width=1024&background=ffffff"
+        ]
+      }
+    }
+  ]
+}
